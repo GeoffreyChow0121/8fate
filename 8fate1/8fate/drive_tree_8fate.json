@@ -1,0 +1,755 @@
+{
+  "id": "12Ht1jinXa6DyQ2dECkGq1gFNkw7n0m7X",
+  "name": "8fate",
+  "type": "folder",
+  "children": [
+    {
+      "id": "1nkPoFtx07o7c5luxh8myvX72Bly4VBH8",
+      "name": "assets",
+      "type": "folder",
+      "children": [
+        {
+          "id": "1xvp_SlsmA-PoO-fW_NwA4rYI2AZpy3oO",
+          "name": "data",
+          "type": "folder",
+          "children": [
+            {
+              "id": "1ByeTvLyNhxpzrHa4PYzVy8odCJ6ZuVTsnpd4zQWvhdM",
+              "name": "app_config.json",
+              "type": "file"
+            },
+            {
+              "id": "1B2WZSxfhu3iCdL_DWCA8oRFD0UVS0THtWBrF5cFSgZs",
+              "name": "timezones.json",
+              "type": "file"
+            },
+            {
+              "id": "1C3jx4LxKSTBDqZJ6foBCPmEUAHdMK-Wq8ZWIQR4QNT0",
+              "name": "README.md",
+              "type": "file"
+            },
+            {
+              "id": "13pjwq8hMM68xouYfTcYoDi0yBQGG0bNdVwt_iH9QYe8",
+              "name": "app_config_Future.json",
+              "type": "file"
+            },
+            {
+              "id": "12RVZTVZW4ZBUaqA2ufN-YQGX_3SqyujELPiVv8xyhso",
+              "name": "error_codes.json",
+              "type": "file"
+            },
+            {
+              "id": "117Wt5i_GWXGVHhWSaJQfsoOFobMsGRM1qD30N6H47g0",
+              "name": "images_manifest.json",
+              "type": "file"
+            },
+            {
+              "id": "1AmeJKCOWlWjd13yMWadXDd_3S39OpVBckxTC2VCo2U8",
+              "name": "index1_registry.json",
+              "type": "file"
+            }
+          ]
+        },
+        {
+          "id": "1Dd3UutU_quoPB36_b1LwL2EuC54Q1PvhV_JRn5teC8Y",
+          "name": "README.md",
+          "type": "file"
+        }
+      ]
+    },
+    {
+      "id": "1RSv4NeiGYwMPfVY7KWpqBuPQdjeDYgP9",
+      "name": "tools",
+      "type": "folder",
+      "children": [
+        {
+          "id": "1RNHjUpCfOaaIpbLKEh5cq120NR6ZyOgU",
+          "name": "scripts",
+          "type": "folder",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "1gyHNe78UZMk8rvmlqY0KVvT-pkPXRwe6",
+      "name": "docs",
+      "type": "folder",
+      "children": [
+        {
+          "id": "10PwDZEOOoBo2OF3AMcSqSt3eVkfOtBC5ghMWJtTsPCw",
+          "name": "Folder_Definitions",
+          "type": "file"
+        }
+      ]
+    },
+    {
+      "id": "17v73zDeV8CLbTEfUjH0D1JNnfvTKuLjJ",
+      "name": "infra",
+      "type": "folder",
+      "children": [
+        {
+          "id": "1PhPdANlagmwGlEixXtEWQ3CMmE9IZtwW",
+          "name": "migrations",
+          "type": "folder",
+          "children": [
+            {
+              "id": "1lTRP9FeMhqCGVDZAj77egpxWHhfotoV9",
+              "name": "ddb",
+              "type": "folder",
+              "children": []
+            },
+            {
+              "id": "1_t7N1ABUmTjevPXtw4UD0KsX_Gl8ViiT",
+              "name": "sql",
+              "type": "folder",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "1SoJkpSxd0r7p2ALBdCrnbjTcXmvzrgm0",
+          "name": "temp_terraform",
+          "type": "folder",
+          "children": []
+        },
+        {
+          "id": "1n_DkyHRD-0BjEhE1zxJ7rw7XkOA5S15j",
+          "name": "cdk",
+          "type": "folder",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "1YMgG1PJbOk7RnitdCvQmGc9kXlElRx5f",
+      "name": "mocks",
+      "type": "folder",
+      "children": [
+        {
+          "id": "1NSPL6oc4JEcGMXJ48ckXqzItJ5WBP_qO",
+          "name": "v1",
+          "type": "folder",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "1_sogLKP8yZRhxvKznQ7ixdrT6NAVkDFY",
+      "name": "contracts",
+      "type": "folder",
+      "children": [
+        {
+          "id": "1DQO5hGWsNU-LmnfIe9uBBuVOhdFENi_A",
+          "name": "v1",
+          "type": "folder",
+          "children": [
+            {
+              "id": "1iPTFFoVAFMVZsx2SdqKs0ZcQZTdTJa90",
+              "name": "schemas",
+              "type": "folder",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "16vzDEvHx31qqvS3CgcHuw4IzMY0yQwvG",
+      "name": "services",
+      "type": "folder",
+      "children": [
+        {
+          "id": "18eb3LLEfCWaxIKPueqlmhJzooHHkLJKV",
+          "name": "jobs-python",
+          "type": "folder",
+          "children": []
+        },
+        {
+          "id": "1UbxEW3hlilcSEZLf4GOXtafWYP9go_3T",
+          "name": "ai-python",
+          "type": "folder",
+          "children": []
+        },
+        {
+          "id": "1UWjXyzKKIX1UcQa6LJstgaPgaDt8R5bH",
+          "name": "gateway-node",
+          "type": "folder",
+          "children": [
+            {
+              "id": "1fNJzfSdVHS6mfuAXOiQx4jw7vDPMdCfz",
+              "name": "legal",
+              "type": "folder",
+              "children": [
+                {
+                  "id": "1tLkjWEJcDSCXAIIAeRLLan5l0Lkba4tw",
+                  "name": "terms",
+                  "type": "folder",
+                  "children": [
+                    {
+                      "id": "1Do5Um0z6EXyJCGt6UQSG-i-rb8cYjqNb7Qa1j0ocoVY",
+                      "name": "v1.0.0.md",
+                      "type": "file"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1QACIb5Z0umArTeKStR15KngPFGMcM1m3",
+      "name": "packages",
+      "type": "folder",
+      "children": [
+        {
+          "id": "1wktbECsLZ2aYD6zL25FnT_Cd54zi_PR5",
+          "name": "ui",
+          "type": "folder",
+          "children": [
+            {
+              "id": "1nUzxpTl3ma2Ck_ACHt9GMkR15_F6mGPd",
+              "name": "screens",
+              "type": "folder",
+              "children": []
+            },
+            {
+              "id": "1yVmdSgYcWYfSbV3t53irN-P4Z8U27WvQ",
+              "name": "styles",
+              "type": "folder",
+              "children": [
+                {
+                  "id": "1DwRVDXI_Hkl5ehiRb9f286Q8MnN0V2FNu7_LSHmyf8M",
+                  "name": "global_OLD.css",
+                  "type": "file"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1iASZVwICcNeaNZ1LWoGcofvmg4cs0aHg",
+          "name": "services",
+          "type": "folder",
+          "children": [
+            {
+              "id": "18WvHWwxoKWER-P3eqxILlLVK3m5hYNCs",
+              "name": "endpoints",
+              "type": "folder",
+              "children": [
+                {
+                  "id": "1AS8gWAminwNv6fHTg2G_omjp4KqLHeckVDqseiQP7yw",
+                  "name": "index.ts",
+                  "type": "file"
+                },
+                {
+                  "id": "11jm7klcWkmg5nJpTM8RMdP_ZV6WGtf0ltR3LguwsTCs",
+                  "name": "sync.ts",
+                  "type": "file"
+                },
+                {
+                  "id": "12-T72eAqNl2mfC33tuEW-Tcbrc5USsv6bvlSyP87n9Y",
+                  "name": "chat.ts",
+                  "type": "file"
+                },
+                {
+                  "id": "12uhAb3BIv-BXCdooeTKPQjzw8n7DsaqnPG5k1RMjnJY",
+                  "name": "insights.ts",
+                  "type": "file"
+                },
+                {
+                  "id": "17ZIQkc3_XqDNkMZxIRZLT4_BDFDc0d7wPc8oaUgi7vA",
+                  "name": "profile.ts",
+                  "type": "file"
+                },
+                {
+                  "id": "18zrt0KtYjOCciEQChQEMmA97DYUq2AUS5DKgxylXQS0",
+                  "name": "zodiac.ts",
+                  "type": "file"
+                },
+                {
+                  "id": "17KmBM72Ie7O_6BPwnpw1oI4UQYBHYwrvoY0e_VzGhgQ",
+                  "name": "portfolio.ts",
+                  "type": "file"
+                },
+                {
+                  "id": "11rdKl27m9i_cr2Zhxv7T-v7z6vUCq7Dk3iTFviIkxIk",
+                  "name": "dashboard.ts",
+                  "type": "file"
+                },
+                {
+                  "id": "18sVkoxsPfaQhyzkqbEKbEX_txFo-0pGqo7aKcCHy2I8",
+                  "name": "timefinder.ts",
+                  "type": "file"
+                },
+                {
+                  "id": "15K5zktT5vwl89ZCGfS8bEoTKQczWd-P3jPBL8xvgveo",
+                  "name": "payments.ts",
+                  "type": "file"
+                },
+                {
+                  "id": "14-LwbEKKOw1JgPDSRiJgXpAk_SJa3ub4DH9T1boHrvE",
+                  "name": "legal.ts",
+                  "type": "file"
+                }
+              ]
+            },
+            {
+              "id": "10vDZ4ij8b5P0GznRQ5IXiqJnouf56CVwDq3G-MEwsYw",
+              "name": "apiClient.ts",
+              "type": "file"
+            },
+            {
+              "id": "11mAm8AK6LEcLgfJlqIZbymZO02o1g5BWyWy8OPLaf98",
+              "name": "sessionStore.ts",
+              "type": "file"
+            },
+            {
+              "id": "10ZsL1gYoTXctDkHgtbZthHurN2OwTom1n_-RpNZ0j04",
+              "name": "sync.ts",
+              "type": "file"
+            },
+            {
+              "id": "1D3GdWEj5aSB-kuSjRisd13wnCspiJzWSJerX5Bi6DLI",
+              "name": "index.ts",
+              "type": "file"
+            },
+            {
+              "id": "1DbtLepGEGGJ6xdWX3W2vxw3yiBcw9Npzp0_ETWbU82k",
+              "name": "README.md",
+              "type": "file"
+            },
+            {
+              "id": "1DGLQkW-SgVLhcETxY12Bo2YVEgOM9665G9_jPrMeNls",
+              "name": "headerGuard.ts",
+              "type": "file"
+            },
+            {
+              "id": "11LV3GmT0gX8dOnoRZCv-FeH_4jQTTwkGbZqzW5PHytE",
+              "name": "cache.ts",
+              "type": "file"
+            },
+            {
+              "id": "11L0KHxUHIQsrOTG78mHEfjmQwwDPfjlRSUcRamzcl38",
+              "name": "auth.ts",
+              "type": "file"
+            },
+            {
+              "id": "11BRnNAbqD7hlGZyRHEPFjGjGiqXKFYIp9HbZmabgCZQ",
+              "name": "errorMap.ts",
+              "type": "file"
+            }
+          ]
+        },
+        {
+          "id": "1ZmcRkRg8e1hRLmJpkNwDZiE2pBdmh7lC",
+          "name": "core",
+          "type": "folder",
+          "children": [
+            {
+              "id": "1DWnExiKJEZWFwC2uYDrYsSr3oyjHZedz",
+              "name": "types",
+              "type": "folder",
+              "children": []
+            },
+            {
+              "id": "1GR5F6nKYONPZft11-Tdxop_JUwoXASr0",
+              "name": "ai-budget",
+              "type": "folder",
+              "children": []
+            },
+            {
+              "id": "1ZGAEm2dvtKcKHl5PCNS48Lj2QxE079L0",
+              "name": "orchestrator",
+              "type": "folder",
+              "children": []
+            },
+            {
+              "id": "1UlyUGpPIuI3TzoHNQKa1p59QTrbE4ODK",
+              "name": "validation",
+              "type": "folder",
+              "children": []
+            },
+            {
+              "id": "1bt12OJ0ZUiPdunoVJpjhWj91-2maujba",
+              "name": "mapping",
+              "type": "folder",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11VYkbVJ6fx6GSTOFli4Q9dsSOKYC15Pv",
+      "name": "apps",
+      "type": "folder",
+      "children": [
+        {
+          "id": "1vEsm-0nNETkT2VwzrnG24kAqRFpxt7e8",
+          "name": "web",
+          "type": "folder",
+          "children": [
+            {
+              "id": "1JsC1ahssIfRimmIeoI4uwv4YBEZDW7XF",
+              "name": "src",
+              "type": "folder",
+              "children": [
+                {
+                  "id": "1FsU5fLpyeC5o2K048lcLZKIdAHrD28CW",
+                  "name": "utils",
+                  "type": "folder",
+                  "children": [
+                    {
+                      "id": "1VAPyyxwCO_xcR-7zmLzJFwq6JF2_WkFAuE9kCRHI-7M",
+                      "name": "cx.ts",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1UsahYnpHce98-yal_M237u80q9WAJBpXJ-_LOMgysH4",
+                      "name": "assets.ts",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1TfkatQxr_enOjCBjE1Kn3Ni7qMDGWize8ez3aUaIl1c",
+                      "name": "format.ts",
+                      "type": "file"
+                    }
+                  ]
+                },
+                {
+                  "id": "1tDBSF2oAwfXw2XRBWrwXvlPunYkOvCIi",
+                  "name": "components",
+                  "type": "folder",
+                  "children": [
+                    {
+                      "id": "1QWXicNBJfrS7kO1NYnFGllqANXuMsCGM85PX6ic6oP0",
+                      "name": "Toasts.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1POMHC_rEcw9XgLLi2ge2U4-AafbiPrCd92Gx4cCztPM",
+                      "name": "ErrorFallback.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1PHKTVsip-IvCY5U8LMixQu1RFxklbxarVlIyVblJIug",
+                      "name": "ErrorBoundary.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1PFqlepDlD7d_foAx8hMdmCrZRkiF60x1RMqGTes0iwY",
+                      "name": "EmptyState.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1PBcNm0iieu3dNgwdjxtn9BzkRd2MXsbdVkRzCdS848o",
+                      "name": "Loader.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1P4SJPr3Zk8hVVIB-KSvB64K8uom9U5Ww663WOGRFRXQ",
+                      "name": "StatusBadge.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1OFutbVsFf88_zWr48EvgiHEPOecME1KDRaSCO99Kc_A",
+                      "name": "Chip.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1NhKj2SHSLU9aiZGTbEKo_RCbghyo7oU2kBIpzSGjXxs",
+                      "name": "Button.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1NQWtcE-gH0v8LcFRCaFEqe_hQr-nWV3aIE-gpisNVFU",
+                      "name": "SectionGrid.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1NCqiS4Pz4GTJv3idzZGk-PKkqGYLq95y6yyF6klfbCU",
+                      "name": "Centered.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1Mej6yeMDi3umops5q6GQP8CJ8FAtxhrNgFYtP34PkHU",
+                      "name": "ErrorBox.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1MHf567RXG1PvBeiLgr3AzzpEMkIuev9v4FZFI29zgvY",
+                      "name": "PageHeader.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1M5tDgiGFsVDD16fI-TsCWRvLCvuqcODolfHORZea-NM",
+                      "name": "AppShell.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1LcSYYaa8lGgKYd74IhCuu8FsbPw8QB_kyrFDvlPDHag",
+                      "name": "Card.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1LPYl9gUl4efCgF0CplBqRzH0ePJxTQ7k-FdVSx5rwgE",
+                      "name": "BottomNav.tsx",
+                      "type": "file"
+                    }
+                  ]
+                },
+                {
+                  "id": "1J5P-lzLlpYZSEcOgtqHnEVb5aDMYUzno",
+                  "name": "i18n",
+                  "type": "folder",
+                  "children": []
+                },
+                {
+                  "id": "1qoAmtZmj_dbeol8ev0taBdeRBKhpDwPb",
+                  "name": "assets",
+                  "type": "folder",
+                  "children": [
+                    {
+                      "id": "1ftt_UzcRceeUHcPuEg-5YWBgzPQY7iNM",
+                      "name": "data",
+                      "type": "folder",
+                      "children": [
+                        {
+                          "id": "1hQpBXcgC0pAw5FBRUybL_KaXxhhwRjat",
+                          "name": "legal",
+                          "type": "folder",
+                          "children": [
+                            {
+                              "id": "1D8GefUnHSQc-4Gwfiqv1_Ji52BUcytLyBi-C0ucItuI",
+                              "name": "terms_v1_en.html",
+                              "type": "file"
+                            },
+                            {
+                              "id": "178iAhxXirNVQcP84Y_hellsY5eunCXKX9UdlenXi1Gc",
+                              "name": "index.json",
+                              "type": "file"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1F-OgVeKSm_a3Uox4f0RUY1tPemHEzKEq",
+                      "name": "legal",
+                      "type": "folder",
+                      "children": [
+                        {
+                          "id": "1F891VN8KNE-wyik4VB17mg-Wn4mQKOzAM3nks_sNZOU",
+                          "name": "terms.v1.0.0.en.html",
+                          "type": "file"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1u5tHhm0CGoLdm1k7e25ByihYzXXxiZRW",
+                      "name": "styles",
+                      "type": "folder",
+                      "children": [
+                        {
+                          "id": "17_MohEvcR5YnGOVl3BQtBVdmPWQ4NqWCvZ9Ev-UCXyo",
+                          "name": "global.css",
+                          "type": "file"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1-JthlQOPhi5h0ukRh2BXjpt4W1O7IBNJ",
+                      "name": "images",
+                      "type": "folder",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "1DN95chNPWDsv4_XlNJa7XYX5zD3cc46q",
+                  "name": "state",
+                  "type": "folder",
+                  "children": []
+                },
+                {
+                  "id": "1uCtv9N_xIc9Pd_27YTSd_Rg-dbY74dRB",
+                  "name": "hooks",
+                  "type": "folder",
+                  "children": [
+                    {
+                      "id": "1RkZALFXQL1YjrojkKq4iqm18r8JlMmUfSXDrehAqi2k",
+                      "name": "useSession.ts",
+                      "type": "file"
+                    },
+                    {
+                      "id": "14Na_bWfBU7xHT4eckWKuQnyn4T8GlCscZAkf4k0h4lk",
+                      "name": "useSyncOnResume.ts",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1SsbVKjcW1Bw06l_JKrKSeBYBX9b59AxUfJ2lhO3G8hc",
+                      "name": "useAsync.ts",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1SlecflNPBaqRANQAzBpmhYp3CqFhwUPWJ06-5xfUuEc",
+                      "name": "useLocalCache.ts",
+                      "type": "file"
+                    }
+                  ]
+                },
+                {
+                  "id": "1ygR8NTDqGgRn6W8xPh6zDSoSCAQsNWmi",
+                  "name": "design-system",
+                  "type": "folder",
+                  "children": []
+                },
+                {
+                  "id": "1gFLjNuuqtu-AIzgOKi62IfmcUsPzjl3d",
+                  "name": "widgets",
+                  "type": "folder",
+                  "children": []
+                },
+                {
+                  "id": "1FqsRSKXNEuAO2nwxdVbI2OQX76doh29z",
+                  "name": "pages",
+                  "type": "folder",
+                  "children": [
+                    {
+                      "id": "1EdTZE5Iee_IJ8xeMICHDBUpKdXgJXCxjca7_FE8RpFA",
+                      "name": "Terms.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1KzDTEG5C_OTZtwt_QUGIDMfS5hJHk9Tk2R9UNjZA80M",
+                      "name": "YinYangDetail.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "17N4jBPnyAbC62FyOhnOC-dftJ-N9TMPI8-5WchexMiw",
+                      "name": "Diagnostics.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "16uEws77cpRU-rrydPaW-TDO0U3Nn21TK0Sc1G3NiSok",
+                      "name": "NotFound.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "14gyJLpsYnyZlMVEYJChB2nT4uBna_hbwTzeqw3y-NrI",
+                      "name": "Dashboard.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1IXf37OBtqT5gl61HZFA5_ZNznz1Wgb5E6jnYuD5xehk",
+                      "name": "AuthCallback.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1KJ9yo4-wLxZ4b-dGx1atyswApDmy6rmovjdcCsHoD8s",
+                      "name": "ZodiacDetail.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1Jlh_vcY0lgcUEcM9YGvGYUoFQ7klGvPn5mpVgy69VTI",
+                      "name": "Upgrade.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1FvQfmaECMDW2A5R282Tx2gLRUrT5yg7A7HlZnOQPbVs",
+                      "name": "Timefinder.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1DxFqE2_NGpyyGwk8qSE8oEIz5Xl9pDgPcDYiSz8ee5g",
+                      "name": "Splash.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1JsHgOVxJxSgENlzLeGhdvC65TrjV0lgHyWo1MVYMZ4E",
+                      "name": "Settings.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1FuT78jzFDE5Ta59nUbpR7mhnYzVP54QIcMPMyGN80Iw",
+                      "name": "Register.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1K4RMdAdwLTxhine0d55BrxWucNU_I4sPHAlhgen2bQ0",
+                      "name": "Profile.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1FzQzMpnXtBnyAeMpLIjzEE9NWGPMwe6EG5kh9ifAjh0",
+                      "name": "Portfolio.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1JdaU9dFfh1s4U_ZWAUPL5vKY6xIrQLbQVLB89koC8uU",
+                      "name": "Payments.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1E76jhLaWOT3rq8VhM-KieiaJ5C3VMWYuuI3yqqTVlag",
+                      "name": "Login.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1KPN28RoGlTLJh4DHDRbIn5XvFfGGeSSNHNlT4ozqkxw",
+                      "name": "DayMasterDetail.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "id": "1HD3HOjnrYgUhCTKoxdd-IiHFeCoGqybgnfjggaZLgc0",
+                      "name": "Chat.tsx",
+                      "type": "file"
+                    }
+                  ]
+                },
+                {
+                  "id": "1q0jt_TF1PS1niPN2RrRNz5cEuvHRkRW5",
+                  "name": "app",
+                  "type": "folder",
+                  "children": []
+                },
+                {
+                  "id": "1FYquOH817LE4lPfyDS8QsptcA3r_RlKUn7vgu1Zf280",
+                  "name": "App.tsx",
+                  "type": "file"
+                },
+                {
+                  "id": "1DCjb76CbD1wgxnr4dPDK500ABYZt1NXSjtw5t5FWWg8",
+                  "name": "main.tsx",
+                  "type": "file"
+                }
+              ]
+            },
+            {
+              "id": "1CD8Y-Ev5DMkQzDvF_PsWerCJkgo02kIoMRI3AAEsrRo",
+              "name": "vite.config.ts",
+              "type": "file"
+            },
+            {
+              "id": "100UHlAV-8KnvSamITBBTuQ5kOjddNV7YUPatGgZq-n8",
+              "name": "index.html",
+              "type": "file"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1D67024MVlS1wl7xY9_ezWCmhhlhlHRTFFxWLXJ02ZS0",
+      "name": "drive_tree_8fate.json",
+      "type": "file"
+    },
+    {
+      "id": "1-I7H3q09KCnkcWDKkzT_DTnu6Iumwd6BoQZV0FoNMgQ",
+      "name": "Folder Paths",
+      "type": "file"
+    }
+  ]
+}
